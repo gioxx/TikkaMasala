@@ -10,8 +10,8 @@
      Breakpoints are in em (1em = 16px at the default text size: 60em = 960px, 40em = 640px), so
      they follow text-only zoom too. */
   --topnav-collapse: 60em;
-  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: "Inter Variable", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --radius: 8px;
   --radius-control: 6px;
   --radius-badge: 4px;
